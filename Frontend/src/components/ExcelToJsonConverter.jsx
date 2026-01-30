@@ -340,7 +340,7 @@ export default function ExcelToJsonConverter() {
       <footer className="mt-20 py-6 border-t border-gray-200 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center text-gray-600 text-sm">
-            <p>Excel to JSON Converter • Made with ❤️ using React & Tailwind CSS</p>
+            <p>Excel to JSON Converter • using React & Tailwind CSS</p>
             <p className="mt-1">Convert your spreadsheets effortlessly</p>
           </div>
         </div>
